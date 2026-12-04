@@ -1,5 +1,5 @@
 
-const Book = require("../models/Book.js");
+const Book = require("../models/book.js");
 
 // Add a new book
 const addBook = async (req, res) => {
