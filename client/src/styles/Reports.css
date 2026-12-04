@@ -1,0 +1,333 @@
+/* REPORTS PAGE */
+.reports-page {
+    display: flex;
+    min-height: 100vh;
+    background: #F7F5EE;
+    font-family: 'DM Sans', sans-serif;
+    color: #28352E;
+}
+
+/* SIDEBAR */
+.reports-sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: #203C32;
+    color: #F7F5EE;
+    padding: 30px 20px;
+}
+
+.reports-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #F7F5EE;
+    margin-bottom: 5px;
+}
+
+.reports-sidebar-subtitle {
+    font-size: 12px;
+    color: #C49A58;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+.reports-nav-heading {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #B9C8BD;
+    margin-bottom: 15px;
+}
+
+.reports-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.reports-nav a {
+    text-decoration: none;
+    color: #E1E8E2;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.reports-nav a:hover {
+    background: #315747;
+    color: white;
+}
+
+.reports-nav a.active {
+    background: #C49A58;
+    color: #203C32;
+    font-weight: 700;
+}
+
+/* MAIN */
+.reports-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+.reports-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.reports-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #203C32;
+    margin: 0 0 8px;
+}
+
+.reports-header p {
+    color: #7B847D;
+    margin: 0;
+    font-size: 14px;
+}
+
+.reports-header button {
+    background: #315747;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.reports-header button:hover {
+    background: #203C32;
+}
+
+/* SECTION HEADINGS */
+.reports-section-title {
+    font-family: 'Playfair Display', serif;
+    color: #203C32;
+    font-size: 24px;
+    margin: 32px 0 18px;
+}
+
+/* REPORT CARDS */
+.report-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.report-card {
+    background: #FFFFFF;
+    padding: 24px;
+    border-radius: 14px;
+    border: 1px solid #E6E4DA;
+    box-shadow: 0 4px 12px rgba(32, 60, 50, 0.04);
+    transition: transform 0.2s ease;
+}
+
+.report-card:hover {
+    transform: translateY(-3px);
+}
+
+.report-card h3 {
+    color: #7B847D;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 15px;
+}
+
+.report-card h2 {
+    color: #203C32;
+    font-size: 29px;
+    margin: 0;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* SALES CARDS */
+.reports-sales-cards .report-card:nth-child(1) {
+    border-top: 4px solid #315747;
+}
+
+.reports-sales-cards .report-card:nth-child(2) {
+    border-top: 4px solid #C49A58;
+}
+
+.reports-sales-cards .report-card:nth-child(3) {
+    border-top: 4px solid #D0A45F;
+}
+
+.reports-sales-cards .report-card:nth-child(4) {
+    border-top: 4px solid #E0A64B;
+}
+
+.reports-sales-cards .report-card:nth-child(5) {
+    border-top: 4px solid #C76B5C;
+}
+
+/* INVENTORY CARDS */
+.reports-inventory-cards .report-card:nth-child(1) {
+    border-top: 4px solid #315747;
+}
+
+.reports-inventory-cards .report-card:nth-child(2) {
+    border-top: 4px solid #E0A64B;
+}
+
+.reports-inventory-cards .report-card:nth-child(3) {
+    border-top: 4px solid #C76B5C;
+}
+
+/* TABLE */
+.reports-table {
+    background: #FFFFFF;
+    border-radius: 14px;
+    overflow-x: auto;
+    border: 1px solid #E6E4DA;
+    box-shadow: 0 4px 12px rgba(32, 60, 50, 0.04);
+}
+
+.reports-table table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+.reports-table th,
+.reports-table td {
+    padding: 16px 18px;
+    text-align: left;
+    border-bottom: 1px solid #EAE9E1;
+    font-size: 14px;
+}
+
+.reports-table th {
+    background: #203C32;
+    color: #F7F5EE;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 600;
+}
+
+.reports-table td {
+    color: #4D5A51;
+}
+
+.reports-table tbody tr:hover {
+    background: #F7F5EE;
+}
+
+.reports-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ORDER STATUS */
+.report-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.report-status.pending {
+    background: #FFF0D5;
+    color: #9B6A20;
+}
+
+.report-status.delivered {
+    background: #E1EEE5;
+    color: #315747;
+}
+
+.report-status.cancelled {
+    background: #F9E2DE;
+    color: #B54E42;
+}
+
+.report-status.other {
+    background: #E8EAE6;
+    color: #536257;
+}
+
+/* EMPTY STATE */
+.reports-empty {
+    padding: 25px;
+    text-align: center;
+    color: #7B847D;
+}
+
+/* LOADING */
+.reports-loading {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F7F5EE;
+    color: #203C32;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .report-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .reports-page {
+        flex-direction: column;
+    }
+
+    .reports-sidebar {
+        width: 100%;
+        min-width: unset;
+        padding: 20px;
+    }
+
+    .reports-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .reports-nav-heading {
+        margin-bottom: 10px;
+    }
+
+    .reports-main {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .reports-main {
+        padding: 15px;
+    }
+
+    .reports-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reports-header h1 {
+        font-size: 27px;
+    }
+
+    .report-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .reports-section-title {
+        font-size: 22px;
+    }
+}

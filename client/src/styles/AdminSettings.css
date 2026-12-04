@@ -1,0 +1,243 @@
+/* ADMIN SETTINGS PAGE */
+.admin-settings-page {
+    display: flex;
+    min-height: 100vh;
+    background: #F7F5EE;
+    font-family: 'DM Sans', sans-serif;
+    color: #28352E;
+}
+
+/* SIDEBAR */
+.settings-sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: #203C32;
+    color: #F7F5EE;
+    padding: 30px 20px;
+}
+
+.settings-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #F7F5EE;
+    margin-bottom: 5px;
+}
+
+.settings-sidebar-subtitle {
+    font-size: 12px;
+    color: #C49A58;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+.settings-nav-heading {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #B9C8BD;
+    margin-bottom: 15px;
+}
+
+.settings-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.settings-nav a {
+    text-decoration: none;
+    color: #E1E8E2;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.settings-nav a:hover {
+    background: #315747;
+    color: white;
+}
+
+.settings-nav a.active {
+    background: #C49A58;
+    color: #203C32;
+    font-weight: 700;
+}
+
+/* MAIN CONTENT */
+.settings-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+.settings-header {
+    margin-bottom: 30px;
+}
+
+.settings-header h1 {
+    font-family: 'Playfair Display', serif;
+    color: #203C32;
+    font-size: 32px;
+    margin: 0 0 8px;
+}
+
+.settings-header > p {
+    color: #7B847D;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* SETTINGS CARDS */
+.settings-card {
+    background: #FFFFFF;
+    padding: 28px;
+    max-width: 800px;
+    border-radius: 14px;
+    border: 1px solid #E6E4DA;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(32, 60, 50, 0.04);
+}
+
+.settings-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: #203C32;
+    margin: 0 0 25px;
+    font-size: 23px;
+}
+
+/* FORM FIELDS */
+.settings-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+    gap: 9px;
+}
+
+.settings-field label {
+    color: #4D5A51;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.settings-field input {
+    padding: 13px 15px;
+    border: 1px solid #E2E3DA;
+    border-radius: 8px;
+    background: #F7F5EE;
+    color: #4D5A51;
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.settings-field input:focus {
+    border-color: #315747;
+    box-shadow: 0 0 0 3px rgba(49, 87, 71, 0.08);
+}
+
+.settings-field input[readonly] {
+    cursor: default;
+}
+
+/* CHANGE PASSWORD BUTTON */
+.settings-card form button {
+    background: #315747;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.settings-card form button:hover {
+    background: #203C32;
+}
+
+.settings-card form button:disabled {
+    background: #8B9A90;
+    cursor: not-allowed;
+}
+
+/* SECURITY / LOGOUT */
+.logout-card {
+    border-top: 4px solid #C76B5C;
+}
+
+.logout-card p {
+    color: #7B847D;
+    margin: 0 0 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.logout-card button {
+    background: #B54E42;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.logout-card button:hover {
+    background: #963D33;
+}
+
+/* LOADING */
+.settings-loading {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F7F5EE;
+    color: #203C32;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .admin-settings-page {
+        flex-direction: column;
+    }
+
+    .settings-sidebar {
+        width: 100%;
+        min-width: unset;
+        padding: 20px;
+    }
+
+    .settings-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .settings-nav-heading {
+        margin-bottom: 10px;
+    }
+
+    .settings-main {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .settings-main {
+        padding: 15px;
+    }
+
+    .settings-header h1 {
+        font-size: 27px;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+}

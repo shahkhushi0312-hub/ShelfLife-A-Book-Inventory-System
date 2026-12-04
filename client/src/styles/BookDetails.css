@@ -1,0 +1,59 @@
+
+/* Book Details Page */
+
+.book-details-page {
+    min-height: 100vh;
+    background-color: #fbf8f2;
+    color: #252b36;
+}
+
+.book-details-image {
+    width: 100%;
+    max-width: 380px;
+    height: 480px;
+    object-fit: contain;
+    padding: 20px;
+    background-color: #f2eadf;
+    border: 1px solid #eadfce;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(90, 60, 30, 0.08);
+}
+
+.book-details-category {
+    display: inline-block;
+    background-color: #f1e3d1;
+    color: #87512e;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.book-details-price {
+    color: #a65f3c;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.book-description {
+    color: #66615c;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.book-details-page .btn-dark {
+    background-color: #29251f;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+}
+
+.book-details-page .btn-dark:hover {
+    background-color: #a65f3c;
+}
+
+@media (max-width: 576px) {
+    .book-details-image {
+        height: 350px;
+    }
+}

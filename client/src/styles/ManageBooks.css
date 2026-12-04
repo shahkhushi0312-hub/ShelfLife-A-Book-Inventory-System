@@ -1,0 +1,191 @@
+
+.manage-books-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #f7f5f0;
+}
+
+.manage-books-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.manage-books-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 7px;
+}
+
+.manage-books-header p {
+    color: #7b8491;
+    font-size: 14px;
+}
+
+.back-dashboard {
+    background: #202b3c;
+    color: white;
+    text-decoration: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.manage-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #eeeae2;
+    border-radius: 13px;
+    margin-bottom: 25px;
+}
+
+.manage-card h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.book-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dddfe3;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: #a96543;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.save-book-button,
+.cancel-book-button {
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.save-book-button {
+    background: #a96543;
+    color: white;
+}
+
+.cancel-book-button {
+    background: #e9e9e9;
+    color: #333;
+}
+
+.success-message,
+.error-message {
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.success-message {
+    background: #e7f5e9;
+    color: #236b32;
+}
+
+.error-message {
+    background: #fbe9e9;
+    color: #a12b2b;
+}
+
+.no-books {
+    color: #89919c;
+    padding: 20px 0;
+}
+
+.books-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.books-table th,
+.books-table td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eeeae2;
+}
+
+.books-table th {
+    background: #f8f7f4;
+    color: #596273;
+    font-weight: 600;
+}
+
+.edit-button,
+.delete-button {
+    border: none;
+    padding: 7px 11px;
+    border-radius: 6px;
+    margin: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.edit-button {
+    background: #e8eef8;
+    color: #294c7a;
+}
+
+.delete-button {
+    background: #fbe9e9;
+    color: #a12b2b;
+}
+
+@media (max-width: 700px) {
+    .manage-books-page {
+        padding: 20px 14px;
+    }
+
+    .manage-books-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .book-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+}

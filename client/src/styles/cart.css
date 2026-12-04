@@ -1,0 +1,174 @@
+
+/* Cart Page */
+
+.cart-page {
+    min-height: 100vh;
+    background-color: #fbf8f2;
+    color: #252b36;
+}
+
+/* Cart Heading */
+
+.cart-heading {
+    background-color: #f1e8dc;
+    padding: 55px 20px;
+}
+
+.cart-heading p:first-child {
+    color: #b66b43;
+    letter-spacing: 2px;
+}
+
+.cart-heading h1 {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.cart-heading p:last-child {
+    color: #6b625a;
+    font-size: 17px;
+}
+
+/* Cart Item */
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 22px;
+    background-color: #fffdf9;
+    border: 1px solid #eadfce;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.cart-item:hover {
+    box-shadow: 0 6px 18px rgba(90, 60, 30, 0.08);
+}
+
+.cart-book-image {
+    width: 115px;
+    height: 145px;
+    object-fit: contain;
+    background-color: #f2eadf;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.cart-book-info {
+    flex: 1;
+}
+
+.cart-book-info h5 {
+    font-weight: 700;
+}
+
+.cart-price {
+    color: #a65f3c;
+    font-weight: 700;
+}
+
+.cart-item-total {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+/* Quantity Buttons */
+
+.quantity-btn {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #d9c4ac;
+    border-radius: 7px;
+    background-color: #f8f0e6;
+    color: #4b382b;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.quantity-btn:hover:not(:disabled) {
+    background-color: #a65f3c;
+    color: white;
+}
+
+.quantity-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Remove Button */
+
+.remove-book-btn {
+    border: none;
+    background: transparent;
+    color: #b14b3d;
+    font-weight: 600;
+    padding: 0;
+}
+
+.remove-book-btn:hover {
+    text-decoration: underline;
+}
+
+/* Order Summary */
+
+.cart-summary {
+    background-color: #f4eadc;
+    border: 1px solid #e5d2bb;
+    border-radius: 15px;
+    padding: 28px;
+    position: sticky;
+    top: 20px;
+}
+
+.cart-summary hr {
+    border-color: #d9c4ac;
+}
+
+/* Empty Cart */
+
+.empty-cart {
+    background-color: #fffdf9;
+    border: 1px solid #eadfce;
+    border-radius: 18px;
+}
+
+/* Buttons */
+
+.cart-page .btn-dark {
+    background-color: #29251f;
+    border: none;
+    border-radius: 8px;
+}
+
+.cart-page .btn-dark:hover {
+    background-color: #a65f3c;
+}
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+    .cart-heading h1 {
+        font-size: 32px;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 15px;
+    }
+
+    .cart-book-image {
+        width: 90px;
+        height: 120px;
+    }
+
+    .cart-item-total {
+        width: 100%;
+        text-align: right;
+    }
+
+    .cart-summary {
+        position: static;
+    }
+}

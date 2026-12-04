@@ -1,0 +1,80 @@
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.home-page {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: #fbf8f2;
+    color: #252b36;
+}
+
+.home-page {
+    background: #fbf8f2;
+    color: #252b36;
+    min-height: 100vh;
+}
+
+.home-page .navbar-brand {
+    color: #252b36;
+}
+
+.home-page .nav-link {
+    color: #444;
+    font-weight: 500;
+}
+
+.home-page .nav-link:hover {
+    color: #f1f1f1;
+}
+
+.home-hero {
+    background: #f1e8da;
+}
+
+.home-hero h1 {
+    line-height: 1.15;
+}
+
+.home-hero .btn-warning {
+    background: #d97845;
+    border-color: #d97845;
+    color: white;
+}
+
+.category-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 95px;
+    padding: 15px;
+    background: #f1e8da;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #252b36;
+    font-weight: 600;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.2s ease;
+}
+
+.category-card:hover {
+    background: #d97845;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.home-footer {
+    background: #252b36;
+    color: white;
+}

@@ -1,0 +1,179 @@
+/* Book Card Size Improvements */
+.browse-book-card {
+    max-width: 360px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Reduce book cover height */
+.browse-book-card .card-img-top {
+    height: 220px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+/* Reduce card content spacing */
+.browse-book-card .card-body {
+    padding: 16px;
+}
+
+/* Slightly reduce title size */
+.browse-book-card h5.fw-bold {
+    font-size: 1.1rem;
+    line-height: 1.35;
+}
+
+/* Reduce paragraph spacing */
+.browse-book-card p {
+    margin-bottom: 10px;
+}
+
+/* Compact buttons */
+.browse-book-card .btn {
+    padding: 9px 12px;
+}
+/* Browse Books Page */
+
+.browse-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fbf8f2;
+    color: #252b36;
+}
+
+/* Page Heading */
+
+.browse-heading {
+    background-color: #f1e8dc;
+    padding: 65px 20px;
+}
+
+.browse-heading p:first-child {
+    color: #b66b43;
+    letter-spacing: 2px;
+}
+
+.browse-heading h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.browse-heading p {
+    color: #6b625a;
+    font-size: 18px;
+}
+
+/* Search and Filters */
+
+.browse-input {
+    min-height: 48px;
+    border: 1px solid #dfcbb5;
+    border-radius: 10px;
+    background-color: #fffdf9;
+}
+
+.browse-input:focus {
+    border-color: #b66b43;
+    box-shadow: 0 0 0 3px rgba(182, 107, 67, 0.12);
+}
+
+/* Book Cards */
+
+.browse-book-card {
+    background-color: #fffdf9;
+    border: 1px solid #eadfce;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.browse-book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(90, 60, 30, 0.10);
+}
+
+.browse-book-card .card-img-top {
+    height: 280px;
+    width: 100%;
+    object-fit: contain;
+    background-color: #f2eadf;
+    padding: 15px;
+}
+
+.browse-book-card .card-body {
+    padding: 20px;
+}
+
+.browse-book-card h5 {
+    color: #252b36;
+}
+
+.book-category {
+    display: inline-block;
+    background-color: #f1e3d1;
+    color: #87512e;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Buttons */
+
+.browse-book-card .btn-dark {
+    background-color:#a65f3c;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.browse-book-card .btn-dark:hover {
+    background-color: #29251f;
+}
+
+
+/* Header Navigation Hover Effect */
+
+.browse-page .navbar .nav-link {
+    color: #33302c;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+
+/* Hover Effect */
+
+.browse-page .navbar .nav-link:hover {
+    background-color: #b66b43;
+    color: white;
+}
+
+.browse-page .navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+/* Active / Current Page */
+
+.browse-page .navbar .nav-link.active {
+    color: #b66b43;
+    font-weight: 700;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+    .browse-heading h1 {
+        font-size: 32px;
+    }
+
+    .browse-book-card .card-img-top {
+        height: 210px;
+    }
+
+    .browse-book-card .card-body {
+        padding: 13px;
+    }
+}

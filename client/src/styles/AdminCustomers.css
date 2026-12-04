@@ -1,0 +1,231 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+.customers-page * {
+    box-sizing: border-box;
+}
+
+.customers-page {
+    display: flex;
+    min-height: 100vh;
+    background: #F7F5EE;
+    color: #28352E;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Sidebar */
+.customers-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #203C32;
+    color: white;
+    padding: 28px 18px;
+    flex-shrink: 0;
+}
+
+.customers-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0 0 8px 10px;
+}
+
+.customers-brand span {
+    color: #C49A58;
+}
+
+.customers-subtitle {
+    color: #b9c9be;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 0 0 35px 10px;
+}
+
+.customers-nav-heading {
+    color: #9aafa3;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin: 25px 10px 12px;
+}
+
+.customers-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.customers-nav a {
+    display: block;
+    color: #d5e0d8;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.customers-nav a:hover {
+    background: #315747;
+    color: white;
+}
+
+.customers-nav a.active {
+    background: #315747;
+    color: white;
+    border-left: 3px solid #C49A58;
+}
+
+/* Main Content */
+.customers-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 38px;
+}
+
+.customers-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.customers-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin: 0 0 8px;
+    color: #203C32;
+}
+
+.customers-header p {
+    color: #7b8491;
+    font-size: 14px;
+    margin: 0;
+}
+
+.customers-header button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #203C32;
+    color: white;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.customers-header button:hover {
+    background: #315747;
+}
+
+/* Summary */
+.customer-summary {
+    background: white;
+    padding: 24px;
+    border: 1px solid #eeeae2;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 14px rgba(32, 60, 50, 0.04);
+    max-width: 350px;
+}
+
+.customer-summary h3 {
+    color: #203C32;
+    font-size: 17px;
+    margin: 0;
+}
+
+/* Table Card */
+.customers-table-card {
+    background: white;
+    padding: 24px;
+    border: 1px solid #eeeae2;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 14px rgba(32, 60, 50, 0.04);
+    overflow: hidden;
+}
+
+.customers-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.customers-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+.customers-table th,
+.customers-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eeeae2;
+    font-size: 13px;
+}
+
+.customers-table th {
+    background: #203C32;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.customers-table tbody tr:hover {
+    background: #faf9f5;
+}
+
+.customers-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Messages */
+.customer-message {
+    padding: 30px;
+    text-align: center;
+    color: #7b8491;
+}
+
+.customer-error {
+    padding: 20px;
+    color: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .customers-main {
+        padding: 28px 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .customers-page {
+        flex-direction: column;
+    }
+
+    .customers-sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .customers-main {
+        padding: 22px 16px;
+    }
+
+    .customers-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .customer-summary {
+        max-width: 100%;
+    }
+
+    .customers-table-card {
+        padding: 14px;
+    }
+}
